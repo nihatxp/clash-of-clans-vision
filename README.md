@@ -3,7 +3,7 @@
 Two pieces of work built around Clash of Clans attack screens: a labelled screen dataset, and a segmentation model
 trained on it that marks where troops can and cannot be deployed.
 
-![Every labelled object](assets/dataset_overview_19630.png)
+![Every labelled object](assets/dataset_overview_31100.png)
 
 - Free dataset sample: [clash-of-clans-screen-segmentation-sample](https://huggingface.co/datasets/nihatxp/clash-of-clans-screen-segmentation-sample)
 - Browse the sample: [Dataset Viewer on Hugging Face](https://huggingface.co/spaces/nihatxp/coc-dataset-viewer)
@@ -17,9 +17,9 @@ battle, the battle itself and the result screen.
 
 | | |
 |---|---|
-| Frames | 19,600+ (growing every day) |
+| Frames | 31,100+ (growing every day) |
 | Scenes | before, during and after the battle |
-| Classes | 2,900+ |
+| Classes | 3,200+ |
 | Objects per frame | about 600 |
 | Screen sizes | 2400×1080 and 1121×978 |
 | Formats | YOLO segmentation and COCO |
@@ -43,7 +43,7 @@ Each mask covers only the pixels
 that are actually visible, so an object behind another object or behind the interface is cut accordingly, and the same
 asset always gets the same class name.
 
-![Classes](assets/dataset_classes_2948.png)
+![Classes](assets/dataset_classes_3200.png)
 
 A 30-frame sample, ten frames each from before, during and after the battle, with images, YOLO labels, COCO annotations and the full class list is
 [on Hugging Face](https://huggingface.co/datasets/nihatxp/clash-of-clans-screen-segmentation-sample), and every
